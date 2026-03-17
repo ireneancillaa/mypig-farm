@@ -122,7 +122,7 @@ class ProfilePage extends StatelessWidget {
                 borderRadius: BorderRadius.circular(12),
                 child: InkWell(
                   onTap: () {
-                    g
+                    
                   },
                   borderRadius: BorderRadius.circular(12),
                   child: const Padding(
